@@ -1,0 +1,1 @@
+# ogle.2moji_kotoba
